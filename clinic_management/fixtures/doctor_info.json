@@ -1,0 +1,417 @@
+[
+ {
+  "availability": [
+   {
+    "day": "Monday",
+    "parent": "Dr. Kavitha Iyer  MBBS, MD, DM (Endocrinology)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "10:00am",
+    "time_to": "12:00pm"
+   },
+   {
+    "day": "Wednesday",
+    "parent": "Dr. Kavitha Iyer  MBBS, MD, DM (Endocrinology)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "01:00pm",
+    "time_to": "06:00pm"
+   },
+   {
+    "day": "Friday",
+    "parent": "Dr. Kavitha Iyer  MBBS, MD, DM (Endocrinology)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "10:00am",
+    "time_to": "06:00pm"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Doctor Info",
+  "email": "kavi@gmail.com",
+  "full_name": "Dr. Kavitha Iyer  MBBS, MD, DM (Endocrinology)",
+  "modified": "2025-08-09 19:35:39.943860",
+  "name": "Dr. Kavitha Iyer  MBBS, MD, DM (Endocrinology)",
+  "naming_series": null,
+  "reception_number": "+91-1234567890",
+  "specialization": "Thyroid issues"
+ },
+ {
+  "availability": [
+   {
+    "day": "Tuesday",
+    "parent": "Dr. Suresh Patil  MBBS, MD (Pulmonary Medicine)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "10:00am",
+    "time_to": "04:00pm"
+   },
+   {
+    "day": "Friday",
+    "parent": "Dr. Suresh Patil  MBBS, MD (Pulmonary Medicine)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "06:00pm",
+    "time_to": "09:00pm"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Doctor Info",
+  "email": "suresh@gmail.com",
+  "full_name": "Dr. Suresh Patil  MBBS, MD (Pulmonary Medicine)",
+  "modified": "2025-08-09 19:33:15.236372",
+  "name": "Dr. Suresh Patil  MBBS, MD (Pulmonary Medicine)",
+  "naming_series": null,
+  "reception_number": "+91-1234567890",
+  "specialization": "Asthma / COPD"
+ },
+ {
+  "availability": [
+   {
+    "day": "Wednesday",
+    "parent": "Dr. Rekha Nair\tMBBS, MS (OB-GYN)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "12:00pm",
+    "time_to": "08:00pm"
+   },
+   {
+    "day": "Friday",
+    "parent": "Dr. Rekha Nair\tMBBS, MS (OB-GYN)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "03:00pm",
+    "time_to": "06:00pm"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Doctor Info",
+  "email": "nair@gmail.com",
+  "full_name": "Dr. Rekha Nair\tMBBS, MS (OB-GYN)",
+  "modified": "2025-08-09 19:34:36.989189",
+  "name": "Dr. Rekha Nair\tMBBS, MS (OB-GYN)",
+  "naming_series": null,
+  "reception_number": "+91-1234567890",
+  "specialization": "Pregnancy check-ups"
+ },
+ {
+  "availability": [
+   {
+    "day": "Monday",
+    "parent": "Dr. Farah Khan  MBBS, MS (OB-GYN)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "06:00pm",
+    "time_to": "09:00pm"
+   },
+   {
+    "day": "Thursday",
+    "parent": "Dr. Farah Khan  MBBS, MS (OB-GYN)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "06:00pm",
+    "time_to": "09:00pm"
+   },
+   {
+    "day": "Saturday",
+    "parent": "Dr. Farah Khan  MBBS, MS (OB-GYN)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "06:00pm",
+    "time_to": "09:00pm"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Doctor Info",
+  "email": "khan@gmail.com",
+  "full_name": "Dr. Farah Khan  MBBS, MS (OB-GYN)",
+  "modified": "2025-08-09 19:33:57.333131",
+  "name": "Dr. Farah Khan  MBBS, MS (OB-GYN)",
+  "naming_series": null,
+  "reception_number": "+91-1234567890",
+  "specialization": "Irregular periods, Menopause"
+ },
+ {
+  "availability": [
+   {
+    "day": "Monday",
+    "parent": "Dr. Sunita Patil  MBBS, MD (Pulmonary Medicine)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "06:00pm",
+    "time_to": "09:30pm"
+   },
+   {
+    "day": "Wednesday",
+    "parent": "Dr. Sunita Patil  MBBS, MD (Pulmonary Medicine)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "05:00pm",
+    "time_to": "08:30pm"
+   },
+   {
+    "day": "Saturday",
+    "parent": "Dr. Sunita Patil  MBBS, MD (Pulmonary Medicine)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "07:00pm",
+    "time_to": "10:00pm"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Doctor Info",
+  "email": "sunita@gmail.com",
+  "full_name": "Dr. Sunita Patil  MBBS, MD (Pulmonary Medicine)",
+  "modified": "2025-08-09 19:32:14.321777",
+  "name": "Dr. Sunita Patil  MBBS, MD (Pulmonary Medicine)",
+  "naming_series": null,
+  "reception_number": "+91-1234567890",
+  "specialization": "Asthma / COPD"
+ },
+ {
+  "availability": [
+   {
+    "day": "Tuesday",
+    "parent": "Dr. Kavin Iyer MBBS, MD, DM (Endocrinology)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "06:00pm",
+    "time_to": "09:00pm"
+   },
+   {
+    "day": "Thursday",
+    "parent": "Dr. Kavin Iyer MBBS, MD, DM (Endocrinology)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "06:30pm",
+    "time_to": "09:30pm"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Doctor Info",
+  "email": "kavin@gmail.com",
+  "full_name": "Dr. Kavin Iyer MBBS, MD, DM (Endocrinology)",
+  "modified": "2025-08-09 19:30:49.949039",
+  "name": "Dr. Kavin Iyer MBBS, MD, DM (Endocrinology)",
+  "naming_series": null,
+  "reception_number": "+91-1234567890",
+  "specialization": "Thyroid issues"
+ },
+ {
+  "availability": [
+   {
+    "day": "Monday",
+    "parent": "Dr. Ramesh Kumar\t MBBS, MD (General Medicine)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "10:00am",
+    "time_to": "06:00pm"
+   },
+   {
+    "day": "Tuesday",
+    "parent": "Dr. Ramesh Kumar\t MBBS, MD (General Medicine)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "11:00am",
+    "time_to": "07:00pm"
+   },
+   {
+    "day": "Wednesday",
+    "parent": "Dr. Ramesh Kumar\t MBBS, MD (General Medicine)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "10:00am",
+    "time_to": "08:00pm"
+   },
+   {
+    "day": "Thursday",
+    "parent": "Dr. Ramesh Kumar\t MBBS, MD (General Medicine)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "12:00pm",
+    "time_to": "09:00pm"
+   },
+   {
+    "day": "Friday",
+    "parent": "Dr. Ramesh Kumar\t MBBS, MD (General Medicine)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "12:00pm",
+    "time_to": "08:00pm"
+   },
+   {
+    "day": "Saturday",
+    "parent": "Dr. Ramesh Kumar\t MBBS, MD (General Medicine)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "10:00pm",
+    "time_to": "04:00pm"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Doctor Info",
+  "email": "sundar2001@gmail.com",
+  "full_name": "Dr. Ramesh Kumar\t MBBS, MD (General Medicine)",
+  "modified": "2025-08-09 19:26:41.909816",
+  "name": "Dr. Ramesh Kumar\t MBBS, MD (General Medicine)",
+  "naming_series": null,
+  "reception_number": "+91-1234567890",
+  "specialization": "Fever, Cough, Cold, Body aches, Weakness, Minor infections, Sudden fever"
+ },
+ {
+  "availability": [
+   {
+    "day": "Monday",
+    "parent": "Dr. Priya Menon   MBBS, MD, DM (Endocrinology)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "10:00am",
+    "time_to": "04:00pm"
+   },
+   {
+    "day": "Tuesday",
+    "parent": "Dr. Priya Menon   MBBS, MD, DM (Endocrinology)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "11:00am",
+    "time_to": "05:00pm"
+   },
+   {
+    "day": "Wednesday",
+    "parent": "Dr. Priya Menon   MBBS, MD, DM (Endocrinology)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "12:00pm",
+    "time_to": "07:00pm"
+   },
+   {
+    "day": "Thursday",
+    "parent": "Dr. Priya Menon   MBBS, MD, DM (Endocrinology)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "10:00am",
+    "time_to": "06:00pm"
+   },
+   {
+    "day": "Friday",
+    "parent": "Dr. Priya Menon   MBBS, MD, DM (Endocrinology)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "04:00pm",
+    "time_to": "09:00pm"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Doctor Info",
+  "email": "priya@gmail.com",
+  "full_name": "Dr. Priya Menon   MBBS, MD, DM (Endocrinology)",
+  "modified": "2025-08-09 19:22:19.159810",
+  "name": "Dr. Priya Menon   MBBS, MD, DM (Endocrinology)",
+  "naming_series": null,
+  "reception_number": "+91-1234567890",
+  "specialization": "Diabetes"
+ },
+ {
+  "availability": [
+   {
+    "day": "Wednesday",
+    "parent": "Dr. Rameshwari Kumar MBBS, MD (General Medicine)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "10:00am",
+    "time_to": "04:00pm"
+   },
+   {
+    "day": "Friday",
+    "parent": "Dr. Rameshwari Kumar MBBS, MD (General Medicine)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "03:00pm",
+    "time_to": "09:00pm"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Doctor Info",
+  "email": "rameshwarikumar@gmail.com",
+  "full_name": "Dr. Rameshwari Kumar MBBS, MD (General Medicine)",
+  "modified": "2025-08-11 10:58:58.124536",
+  "name": "Dr. Rameshwari Kumar MBBS, MD (General Medicine)",
+  "naming_series": null,
+  "reception_number": "+91-1234567890",
+  "specialization": "Fever, Cough, Cold, Body aches, Weakness, Minor infections, Sudden fever"
+ },
+ {
+  "availability": [
+   {
+    "day": "Monday",
+    "parent": "Dr. Anita Verma MBBS, MD, DM (Cardiology)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "04:00pm",
+    "time_to": "09:00pm"
+   },
+   {
+    "day": "Wednesday",
+    "parent": "Dr. Anita Verma MBBS, MD, DM (Cardiology)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "05:00pm",
+    "time_to": "10:00pm"
+   },
+   {
+    "day": "Saturday",
+    "parent": "Dr. Anita Verma MBBS, MD, DM (Cardiology)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "12:00pm",
+    "time_to": "03:00pm"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Doctor Info",
+  "email": "anita@gmail.com",
+  "full_name": "Dr. Anita Verma MBBS, MD, DM (Cardiology)",
+  "modified": "2025-08-09 19:28:55.145249",
+  "name": "Dr. Anita Verma MBBS, MD, DM (Cardiology)",
+  "naming_series": null,
+  "reception_number": "+91-1234567890",
+  "specialization": "Hypertension, Blood pressure screening"
+ },
+ {
+  "availability": [
+   {
+    "day": "Tuesday",
+    "parent": "Dr. Anil Verma\t MBBS, MD, DM (Cardiology)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "10:00am",
+    "time_to": "04:00pm"
+   },
+   {
+    "day": "Thursday",
+    "parent": "Dr. Anil Verma\t MBBS, MD, DM (Cardiology)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "10:00am",
+    "time_to": "01:00pm"
+   },
+   {
+    "day": "Friday",
+    "parent": "Dr. Anil Verma\t MBBS, MD, DM (Cardiology)",
+    "parentfield": "availability",
+    "parenttype": "Doctor Info",
+    "time_from": "10:00am",
+    "time_to": "01:00pm"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Doctor Info",
+  "email": "anil@gmail.com",
+  "full_name": "Dr. Anil Verma\t MBBS, MD, DM (Cardiology)",
+  "modified": "2025-08-09 19:36:15.531099",
+  "name": "Dr. Anil Verma\t MBBS, MD, DM (Cardiology)",
+  "naming_series": null,
+  "reception_number": "+91-1234567890",
+  "specialization": "Hypertension, Blood pressure screening"
+ }
+]

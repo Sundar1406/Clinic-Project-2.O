@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Appointment Confirmation - NovaCare Hospital</title>
+  <style>
+    :root {
+      --nova-blue: #2D7ABF;
+      --nova-green: #58C27D;
+    }
+
+    * {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .header {
+      text-align: center;
+      border-bottom: 2px solid var(--nova-blue);
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+
+    .header img {
+      height: 80px;
+      margin-bottom: 5px;
+    }
+
+    .header h2 {
+      color: var(--nova-blue);
+      margin: 5px 0 0 0;
+      font-size: 24px;
+    }
+
+    .header small {
+      color: var(--nova-green);
+      font-size: 14px;
+      display: block;
+      margin-top: 2px;
+    }
+
+    .content {
+      font-size: 16px;
+      color: #333;
+      line-height: 1.5;
+    }
+
+    .content b {
+      color: var(--nova-blue);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <img src="/assets/clinic_management/image/image-removebg-preview.png" alt="NovaCare Hospital Logo">
+    <h2>NovaCare Hospital</h2>
+    <small>Compassion. Care. Cure.</small>
+  </div>
+
+  <div class="content">
+    <p>Dear {{ full_name }},</p>
+
+    <p>Your appointment for <b>{{ cause }}</b> is confirmed.</p>
+
+    <p>
+      Date: {{ select_appointment_day }}<br>
+      Time: {{ time_from }} - {{ time_to }}<br>
+      Appointment Slot: {{ fix_your_time }}
+    </p>
+
+    <p>
+      Address: The NovaCare Hospital in Chennai is located at 21/22 Greams Lane,<br>
+      Off Greams Road, Chennai, Tamil Nadu, 600006.<br>
+      It's situated opposite the Thousand Lights Police Station.<br>
+      You can also find us at Greames Road.
+    </p>
+
+    <p>Thank you for choosing NovaCare Hospital.</p>
+  </div>
+
+</body>
+</html>

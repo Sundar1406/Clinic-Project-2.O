@@ -1,0 +1,113 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:patient_name",
+ "creation": "2025-08-19 15:12:01.350015",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "test_results_section",
+  "med_number",
+  "patient_name",
+  "test_type",
+  "required_by",
+  "column_break_veni",
+  "required_date",
+  "status",
+  "drs_suggestion",
+  "section_break_omeb",
+  "result"
+ ],
+ "fields": [
+  {
+   "fieldname": "test_results_section",
+   "fieldtype": "Section Break",
+   "label": "Test Results"
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "test_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Test Type",
+   "options": "Calcium Test\nCBC Haemogram\nCreatinine (Serum)\nCRP (C-Reactive Protein)\nElectrolytes (Serum)\nESR (Automated)\nFasting Blood Sugar (FBS)\nHbA1c\nLipid Profile (Mini, Fasting)\nLiver Function Test (Maxi)\nPT (Prothrombin Time)\nKidney Function Test (KFT)\nSGPT / ALT\nThyroid Profile \u2013 I\nTSH (Ultrasensitive)\nUrea (Serum)\nUric Acid (Serum)\nVitamin B12 (Cyanocobalamin)\nVitamin D (25-Hydroxy)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_veni",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "required_date",
+   "fieldtype": "Date",
+   "label": "Required Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Pending\nCompleted"
+  },
+  {
+   "fieldname": "drs_suggestion",
+   "fieldtype": "Small Text",
+   "label": "Dr's Suggestion"
+  },
+  {
+   "fieldname": "required_by",
+   "fieldtype": "Data",
+   "label": "Required By",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_omeb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "result",
+   "fieldtype": "Text Editor",
+   "label": "Result",
+   "read_only": 1
+  },
+  {
+   "fieldname": "med_number",
+   "fieldtype": "Data",
+   "label": "Med. Number",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-28 11:29:45.793604",
+ "modified_by": "Administrator",
+ "module": "Cinic Management",
+ "name": "Lab Result",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

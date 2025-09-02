@@ -1,0 +1,157 @@
+/* ==================== Custom Desk Theme ==================== */
+
+/* ===== Global Font ===== */
+body, .form-control, .modal, .page-title, .layout-main, 
+.navbar, .awesomplete, .btn {
+  font-family: 'Inter', sans-serif !important;
+  color: #111827 !important;
+}
+
+/* ===== Backgrounds ===== */
+.layout-main-section, .form-section, .page-container {
+  background: #f9fafb !important;  
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background: linear-gradient(135deg, #0072CE, #28A745) !important; 
+  color: #fff !important;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.navbar .navbar-brand, 
+.navbar .navbar-brand:hover {
+  color: #fff !important;
+  font-weight: 700;
+}
+.navbar .navbar-nav .nav-link {
+  color: #fff !important;
+  transition: 0.2s ease;
+}
+.navbar .navbar-nav .nav-link:hover {
+  color: #e0e0e0 !important;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+  background: linear-gradient(180deg, #0072CE 0%, #28A745 100%) !important;
+  border-right: none !important;
+  color: #fff !important;
+}
+.sidebar .desk-sidebar-item a {
+  color: #fff !important;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+.sidebar .desk-sidebar-item a:hover {
+  background: rgba(255,255,255,0.15) !important;
+}
+.sidebar .desk-sidebar-item.active a {
+  background: rgba(255,255,255,0.25) !important;
+  font-weight: 600;
+}
+
+/* ===== Workspace / Cards ===== */
+.widget, .workspace .card, .card {
+  background: #fff !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06) !important;
+  border: none !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.widget:hover, .workspace .card:hover, .card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08) !important;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  transition: all 0.2s ease;
+}
+.btn-primary {
+  background: linear-gradient(135deg, #0072CE, #28A745) !important;
+  border: none !important;
+  color: #fff !important;
+}
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+.btn-secondary {
+  background: #f3f4f6 !important;
+  border: 1px solid #e5e7eb !important;
+  color: #333 !important;
+}
+
+/* ===== Forms ===== */
+.control-label {
+  font-weight: 600 !important;
+  color: #374151 !important;
+}
+.form-control {
+  border-radius: 6px !important;
+  border: 1px solid #d1d5db !important;
+}
+.form-control:focus {
+  border-color: #0072CE !important;
+  box-shadow: 0 0 0 3px rgba(0,114,206,0.25) !important;
+}
+
+/* ===== Modals ===== */
+.modal-content {
+  border-radius: 12px !important;
+  border: none !important;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+.modal-header {
+  background: linear-gradient(135deg, #0072CE, #28A745) !important;
+  color: #fff !important;
+  border-bottom: none !important;
+}
+.modal-footer {
+  border-top: 1px solid #e5e7eb !important;
+}
+
+/* ===== Lists / Reports ===== */
+.list-row-container {
+  border-bottom: 1px solid #e5e7eb !important;
+}
+.list-row:hover {
+  background: rgba(0,114,206,0.05) !important;
+}
+.report-container .dt-cell {
+  border: 1px solid #e5e7eb !important;
+}
+.report-container .dt-cell__content {
+  color: #333 !important;
+}
+
+/* ===== Page Titles ===== */
+.page-title {
+  font-size: 1.4rem !important;
+  font-weight: 700 !important;
+  color: #0072CE !important;
+}
+
+/* ===== Badges / Tags ===== */
+.badge-primary {
+  background: #0072CE !important;
+}
+.badge-success {
+  background: #28A745 !important;
+}
+
+/* ===== Scrollbar ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #0072CE, #28A745);
+  border-radius: 6px;
+}

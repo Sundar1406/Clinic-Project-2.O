@@ -1,0 +1,104 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:full_name",
+ "creation": "2025-08-05 12:20:01.219332",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "full_name",
+  "specialization",
+  "column_break_ykpu",
+  "email",
+  "reception_number",
+  "drs_image",
+  "section_break_cmtk",
+  "availability"
+ ],
+ "fields": [
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Full Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "specialization",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Specialization ",
+   "options": "\nFever, Cough, Cold, Depression, Body aches, Weakness, Minor infections, Sudden fever\nDiabetes\nHypertension, Blood pressure screening\nThyroid issues\nAsthma / COPD\nAnxiety, Depression, Counseling\nPregnancy check-ups\nIrregular periods, Menopause\nAnnual physicals, Cancer screening\nSprains\nMinor cuts",
+   "placeholder": "--select--",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ykpu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Data",
+   "label": "Naming Series",
+   "options": "Dr id.-.###",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reception_number",
+   "fieldtype": "Phone",
+   "label": "Reception Number"
+  },
+  {
+   "fieldname": "section_break_cmtk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "availability",
+   "fieldtype": "Table",
+   "label": "Availability",
+   "options": "Doctor Info Child"
+  },
+  {
+   "fieldname": "drs_image",
+   "fieldtype": "Attach Image",
+   "hidden": 1,
+   "label": "Dr's Image"
+  }
+ ],
+ "grid_page_length": 50,
+ "image_field": "drs_image",
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-30 16:45:01.458588",
+ "modified_by": "Administrator",
+ "module": "Cinic Management",
+ "name": "Doctor Info",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "specialization",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

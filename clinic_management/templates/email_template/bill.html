@@ -1,0 +1,22 @@
+<div>
+    <p>Dear {{ patient }},</p>
+
+    <p>Your invoice <b>{{ med_number }}</b> has been generated.</p>
+
+    <p>
+        Invoice No: {{ name }}<br>
+        Payment Date: {{ frappe.utils.formatdate(payment_date) }}<br>
+        Payment Status: <b>{{ payment_status }}</b><br>
+        Payment ID: {{ payment_id }}<br>
+        Total Amount: ₹ {{ total_amount }}
+    </p>
+
+    <p>
+        Address: The NovaCare Hospital in Chennai is located at 21/22 Greams Lane,<br>
+        Off Greams Road, Chennai, Tamil Nadu, 600006.<br>
+        It's situated opposite the Thousand Lights Police Station.<br>
+        You can also find us at Greames Road.
+    </p>
+
+    <p>Thank you for choosing <b>NovaCare Hospital</b>.</p>
+</div>

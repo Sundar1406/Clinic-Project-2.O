@@ -1,0 +1,35 @@
+{
+ "add_total_row": 0,
+ "add_translate_data": 0,
+ "columns": [],
+ "creation": "2025-08-25 19:20:50.696348",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "letter_head": "Consultation",
+ "letterhead": null,
+ "modified": "2025-08-25 19:20:50.696348",
+ "modified_by": "Administrator",
+ "module": "Cinic Management",
+ "name": "Appointment Report",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Appointment test",
+ "report_name": "Appointment Report",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Patients"
+  },
+  {
+   "role": "Doctor"
+  }
+ ],
+ "timeout": 0
+}

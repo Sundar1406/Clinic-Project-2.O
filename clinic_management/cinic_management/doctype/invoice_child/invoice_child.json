@@ -1,0 +1,47 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-23 16:14:34.593514",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "consultation_fee",
+  "lab_test_fee",
+  "pharmacy_bill"
+ ],
+ "fields": [
+  {
+   "fieldname": "consultation_fee",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Consultation Fee"
+  },
+  {
+   "fieldname": "pharmacy_bill",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Pharmacy Bill"
+  },
+  {
+   "fieldname": "lab_test_fee",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Lab Test Fee"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-08-23 16:24:36.946610",
+ "modified_by": "Administrator",
+ "module": "Cinic Management",
+ "name": "Invoice Child",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

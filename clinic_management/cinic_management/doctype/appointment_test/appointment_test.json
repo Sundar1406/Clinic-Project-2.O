@@ -1,0 +1,212 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-09 11:31:55.212635",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "patient_details_section",
+  "med_number",
+  "full_name",
+  "first_name",
+  "last_name",
+  "email",
+  "cause",
+  "available_doctors",
+  "column_break_jwlv",
+  "mobile_number",
+  "date_of_birth",
+  "age",
+  "gender",
+  "address",
+  "select_cause_availability_doctor_tab",
+  "select_cause_availability_doctor_section",
+  "drs_for_cause",
+  "select_appointment_day",
+  "medical_history_image",
+  "medical_history",
+  "column_break_mnpc",
+  "time_to",
+  "time_from",
+  "fix_your_time",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Full Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "cause",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Cause",
+   "options": "\nFever\nCough, cold\nBody aches\nWeakness, tiredness\nMinor infections\nDiabetes\nHypertension\nThyroid issues\nAsthma/COPD\nBlood tests\nX-ray, MRI, CT scan\nECG, ECHO\nAnxiety\nDepression\nCounseling or therapy sessions\nPregnancy check-ups\nIrregular periods\nMenopause-related symptoms\nAnnual physicals\nCancer screening\nBlood pressure/diabetes screening\nSprains\nMinor cuts\nSudden fever\nOthers...",
+   "placeholder": "--select--"
+  },
+  {
+   "fieldname": "column_break_jwlv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "drs_for_cause",
+   "fieldtype": "Link",
+   "label": "Drs. for cause",
+   "options": "Doctor Info"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Phone",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": "\nMale\nFemale\nOthers",
+   "placeholder": "--select--"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address"
+  },
+  {
+   "depends_on": "select_appointment_day",
+   "fieldname": "time_from",
+   "fieldtype": "Data",
+   "label": "Time From",
+   "read_only": 1
+  },
+  {
+   "depends_on": "time_from",
+   "fieldname": "time_to",
+   "fieldtype": "Data",
+   "label": "Time To",
+   "read_only": 1
+  },
+  {
+   "depends_on": "drs_for_cause",
+   "fieldname": "select_appointment_day",
+   "fieldtype": "Select",
+   "label": "Select Appointment Day",
+   "options": "\nMonday\nTuesday\nWednesday\nThursday\nFriday\nSaturday\nSunday",
+   "placeholder": "--select--"
+  },
+  {
+   "default": "0",
+   "fieldname": "available_doctors",
+   "fieldtype": "Check",
+   "label": "Available Doctors"
+  },
+  {
+   "fieldname": "fix_your_time",
+   "fieldtype": "Select",
+   "label": "Fix Your Time"
+  },
+  {
+   "depends_on": "available_doctors",
+   "fieldname": "select_cause_availability_doctor_section",
+   "fieldtype": "Section Break",
+   "label": "Select Cause, Availability, Doctor"
+  },
+  {
+   "fieldname": "column_break_mnpc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Appointment test",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "patient_details_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Details"
+  },
+  {
+   "fieldname": "medical_history_image",
+   "fieldtype": "Image",
+   "label": "Medical History Image",
+   "options": "medical_history"
+  },
+  {
+   "description": "Please upload your medical history report, if available.",
+   "fieldname": "medical_history",
+   "fieldtype": "Attach",
+   "label": "Medical History"
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Int",
+   "label": "Age"
+  },
+  {
+   "fieldname": "med_number",
+   "fieldtype": "Data",
+   "label": "Med. Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "select_cause_availability_doctor_tab",
+   "fieldtype": "Tab Break",
+   "label": "Doctor Availability"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-09-02 15:01:10.524610",
+ "modified_by": "Administrator",
+ "module": "Cinic Management",
+ "name": "Appointment test",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,261 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:naming_series",
+ "creation": "2025-08-05 15:06:57.558043",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "doctor_consultation_section",
+  "naming_series",
+  "med_number",
+  "patient_name",
+  "patient_dob",
+  "age",
+  "email",
+  "gender",
+  "medical_condition",
+  "column_break_yxjm",
+  "doctor",
+  "diagnosis",
+  "consultation_fee",
+  "lab_test",
+  "pharmacy",
+  "patients_medical_history_section",
+  "medical_history_image",
+  "medical_history",
+  "column_break_ocik",
+  "ocr_text",
+  "reports",
+  "lab_test_tab",
+  "lab_test_section",
+  "test_type",
+  "required_by",
+  "required_date",
+  "column_break_zubd",
+  "suggestion",
+  "pharmacy_tab",
+  "section_break_timm",
+  "medications",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "doctor",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Doctor",
+   "options": "Doctor Info",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_yxjm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "diagnosis",
+   "fieldtype": "Small Text",
+   "label": "Diagnosis "
+  },
+  {
+   "depends_on": "pharmacy",
+   "fieldname": "section_break_timm",
+   "fieldtype": "Section Break",
+   "label": "Pharmacy"
+  },
+  {
+   "fieldname": "medications",
+   "fieldtype": "Table",
+   "label": "Medications",
+   "options": "Prescription Item Child"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Naming Series",
+   "options": "Consult-.DD.-.MM.-.###"
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "patient_dob",
+   "fieldtype": "Date",
+   "label": "Patient DOB",
+   "read_only": 1
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": "Male\nFemale\nOthers",
+   "read_only": 1
+  },
+  {
+   "fieldname": "medical_condition",
+   "fieldtype": "Data",
+   "label": "Medical Condition",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "lab_test",
+   "fieldtype": "Check",
+   "label": "Lab Test"
+  },
+  {
+   "default": "0",
+   "fieldname": "pharmacy",
+   "fieldtype": "Check",
+   "label": "Pharmacy"
+  },
+  {
+   "depends_on": "lab_test",
+   "fieldname": "lab_test_section",
+   "fieldtype": "Section Break",
+   "label": "Lab Test "
+  },
+  {
+   "fieldname": "test_type",
+   "fieldtype": "Select",
+   "label": "Test Type",
+   "options": "Calcium Test\nCBC Haemogram\nCreatinine (Serum)\nCRP (C-Reactive Protein)\nElectrolytes (Serum)\nESR (Automated)\nFasting Blood Sugar (FBS)\nHbA1c\nLipid Profile (Mini, Fasting)\nLiver Function Test (Maxi)\nPT (Prothrombin Time)\nKidney Function Test (KFT)\nSGPT / ALT\nThyroid Profile \u2013 I\nTSH (Ultrasensitive)\nUrea (Serum)\nUric Acid (Serum)\nVitamin B12 (Cyanocobalamin)\nVitamin D (25-Hydroxy)"
+  },
+  {
+   "fieldname": "required_by",
+   "fieldtype": "Link",
+   "label": "Required By ",
+   "options": "Doctor Info"
+  },
+  {
+   "fieldname": "required_date",
+   "fieldtype": "Date",
+   "label": "Required Date"
+  },
+  {
+   "fieldname": "doctor_consultation_section",
+   "fieldtype": "Section Break",
+   "label": "Doctor Consultation"
+  },
+  {
+   "fieldname": "column_break_zubd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "suggestion",
+   "fieldtype": "Small Text",
+   "label": "Suggestion"
+  },
+  {
+   "fieldname": "patients_medical_history_section",
+   "fieldtype": "Section Break",
+   "label": "Patient's Medical History",
+   "read_only": 1
+  },
+  {
+   "fieldname": "medical_history",
+   "fieldtype": "Attach",
+   "label": "Medical History"
+  },
+  {
+   "fieldname": "medical_history_image",
+   "fieldtype": "Image",
+   "label": "Medical History Image",
+   "options": "medical_history"
+  },
+  {
+   "fieldname": "column_break_ocik",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ocr_text",
+   "fieldtype": "Long Text",
+   "label": "OCR Text"
+  },
+  {
+   "fieldname": "consultation_fee",
+   "fieldtype": "Currency",
+   "label": "Consultation Fee",
+   "options": "Pending\nRefer to lab\nLab Tests Ordered\nLab Results received\nPharmacy notified"
+  },
+  {
+   "fieldname": "med_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Med. Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Int",
+   "label": "Age",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Consultation",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email",
+   "read_only": 1
+  },
+  {
+   "fieldname": "lab_test_tab",
+   "fieldtype": "Tab Break",
+   "label": "Lab Test"
+  },
+  {
+   "fieldname": "pharmacy_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pharmacy"
+  },
+  {
+   "fieldname": "reports",
+   "fieldtype": "Small Text",
+   "label": "Reports"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-09-01 15:36:48.206748",
+ "modified_by": "Administrator",
+ "module": "Cinic Management",
+ "name": "Consultation",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "patient_name",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
