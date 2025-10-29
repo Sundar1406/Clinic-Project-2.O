@@ -17,7 +17,8 @@
   "total_amount",
   "payment_id",
   "section_break_cpnb",
-  "items"
+  "items",
+  "amended_from"
  ],
  "fields": [
   {
@@ -87,12 +88,23 @@
    "fieldname": "email",
    "fieldtype": "Data",
    "label": "Email"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Invoice Bill",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
+ "is_submittable": 1,
  "links": [],
- "modified": "2025-09-01 13:48:48.537854",
+ "modified": "2025-10-29 11:32:30.948036",
  "modified_by": "Administrator",
  "module": "Cinic Management",
  "name": "Invoice Bill",
@@ -112,6 +124,7 @@
    "write": 1
   }
  ],
+ "queue_in_background": 1,
  "row_format": "Dynamic",
  "sort_field": "modified",
  "sort_order": "DESC",

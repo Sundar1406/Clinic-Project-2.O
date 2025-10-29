@@ -1,0 +1,154 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"DoCoWL2t3S\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Intro\",\"col\":12}},{\"id\":\"Lj53eS1mlJ\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h1\\\"><b>NovaCare Hospital Doc</b></span>\",\"col\":12}},{\"id\":\"A-sAe-dozk\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"vhRaVBXjgk\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Doctor and Appointment Management</span>\",\"col\":9}},{\"id\":\"saZ21QvNJA\",\"type\":\"card\",\"data\":{\"card_name\":\"Appointments and Consultations\",\"col\":4}},{\"id\":\"MD0x0N_62q\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"VpUbDmLhQ4\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b></b></span><span class=\\\"h4\\\">Lab Tests &amp; Results</span><b></b>\",\"col\":9}},{\"id\":\"yMQmn8FveD\",\"type\":\"card\",\"data\":{\"card_name\":\"Laboratory \",\"col\":4}},{\"id\":\"5rqsH44ABG\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"0eZ_MqIyPW\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b></b></span><span class=\\\"h4\\\">Pharmacy Services and Billing Management</span><b></b>\",\"col\":9}},{\"id\":\"qdp2Edj5mA\",\"type\":\"card\",\"data\":{\"card_name\":\"Pharmacy Item\",\"col\":4}},{\"id\":\"Ji6ktfkCrt\",\"type\":\"card\",\"data\":{\"card_name\":\"Invoice Bill\",\"col\":4}}]",
+ "creation": "2025-08-26 16:04:38.056341",
+ "custom_blocks": [
+  {
+   "custom_block_name": "Intro",
+   "label": "Intro"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "non-profit",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "NovaCare Hospital Project",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Invoice Bill",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Invoice Bill",
+   "link_count": 0,
+   "link_to": "Invoice Bill",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Laboratory ",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Lab Test",
+   "link_count": 0,
+   "link_to": "Lab Test",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Lab Result",
+   "link_count": 0,
+   "link_to": "Lab Result",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Appointments and Consultations",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Appointment test",
+   "link_count": 0,
+   "link_to": "Appointment test",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Consultation",
+   "link_count": 0,
+   "link_to": "Consultation",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Pharmacy Item",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Pharmacy Item",
+   "link_count": 0,
+   "link_to": "Pharmacy Item",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Pharmacy Sale",
+   "link_count": 0,
+   "link_to": "Pharmacy Sale",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-10-29 16:49:28.796791",
+ "modified_by": "Administrator",
+ "module": "Cinic Management",
+ "name": "NovaCare Hospital Project",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Doctor"
+  },
+  {
+   "role": "Patients"
+  },
+  {
+   "role": "Lab Technician"
+  },
+  {
+   "role": "Pharmacy Staff"
+  }
+ ],
+ "sequence_id": 1.0,
+ "shortcuts": [],
+ "title": "NovaCare Hospital Project"
+}

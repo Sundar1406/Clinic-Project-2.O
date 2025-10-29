@@ -47,7 +47,7 @@ class InvoiceBill(Document):
 def validate(self):
     self.total_amount = 0
     for item in self.items:
-        item.amount = item.quantity * item.rate_of_the_product
+        item.amount = flt(item.quantity) * flt(item.rate_of_the_product)
         self.total_amount += item.amount
 
 #--------------------------------Data transfer from Pharmacy to Invoice-------------------------------- 

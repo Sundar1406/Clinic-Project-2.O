@@ -3,6 +3,14 @@
 frappe.ui.form.on("Lab Test", {
     refresh(frm) {
         frm.add_custom_button("Send to Dr", () => {
+             if (frm.doc.status !== "Completed") {
+                frappe.msgprint({
+                    title: "Action Not Allowed",
+                    message: "Please mark this Lab Test as <b>Completed</b> before sending it to the doctor.",
+                    indicator: "red"
+                });
+                return; 
+            }
             frappe.call({
                 method: "clinic_management.cinic_management.doctype.lab_result.lab_result.test_result",
                 args: {
@@ -17,11 +25,11 @@ frappe.ui.form.on("Lab Test", {
             });
         },
 //-----------This a Lab Test status completed validation
-    status: function(frm) {
-        if (frm.doc.status === "Completed" && !frm.doc.result) {
-            frappe.throw("Please enter the test result before marking the status as Completed.");
-        }
-    },
+    // status: function(frm) {
+    //     if (frm.doc.status === "Completed" && !frm.doc.result) {
+    //         frappe.throw("Please enter the test result before marking the status as Completed.");
+    //     }
+    // },
 
 //-----------Lab Test Selection
     test(frm){

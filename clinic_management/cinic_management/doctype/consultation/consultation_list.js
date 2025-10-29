@@ -12,6 +12,7 @@ frappe.listview_settings["Consultation"] = {
   }
 };
 
+                                                                                                            
 
 function show_chart_dialog(data) {
     let d = new frappe.ui.Dialog({

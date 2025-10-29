@@ -1,0 +1,59 @@
+/* ==================== 🎨 Poppins Font Styling for All List Views and Buttons ==================== */
+
+/* ===== Import Poppins font ===== */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+/* ===== Base font styling for list views ===== */
+.list-row-container,
+.list-row,
+.list-row-col,
+.list-row-col > span,
+.list-row-col > div {
+  font-family: "Poppins", sans-serif !important;
+  color: #0f172a !important; /* Deep navy */
+  font-weight: 500;
+  font-style: normal;
+}
+
+/* ===== Page Headings ===== */
+.page-head .title-text {
+  font-family: "Poppins", sans-serif !important;
+  font-size: 1.5rem !important;
+  color: #1e40af !important; /* Indigo blue accent */
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* ===== Buttons ===== */
+.btn,
+.btn-primary,
+.btn-default {
+  font-family: "Poppins", sans-serif !important;
+  letter-spacing: 0.5px;
+  font-weight: 500;
+  color: #ffffff !important;
+  background-color: #2563eb !important; /* Modern blue */
+  border: none !important;
+  border-radius: 8px !important;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn:hover {
+  background-color: #1e3a8a !important;
+  transform: scale(1.03);
+}
+
+/* ===== Dropdowns ===== */
+.dropdown-menu li > a,
+.dropdown-item {
+  font-family: "Poppins", sans-serif !important;
+  color: #334155 !important;
+  font-weight: 500;
+}
+
+/* ===== Example usage for standalone text ===== */
+.sample {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  color: #0f172a;
+}

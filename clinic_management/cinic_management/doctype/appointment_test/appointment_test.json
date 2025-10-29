@@ -1,6 +1,8 @@
 {
  "actions": [],
  "allow_rename": 1,
+ "autoname": "format:{first_name}-{#####}",
+ "color": "#8B0000",
  "creation": "2025-08-09 11:31:55.212635",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -19,6 +21,7 @@
   "age",
   "gender",
   "address",
+  "status",
   "select_cause_availability_doctor_tab",
   "select_cause_availability_doctor_section",
   "drs_for_cause",
@@ -35,6 +38,7 @@
   {
    "fieldname": "first_name",
    "fieldtype": "Data",
+   "in_list_view": 1,
    "label": "First Name",
    "reqd": 1
   },
@@ -47,18 +51,22 @@
    "fieldname": "full_name",
    "fieldtype": "Data",
    "in_list_view": 1,
+   "in_preview": 1,
+   "is_virtual": 1,
    "label": "Full Name",
    "read_only": 1
   },
   {
    "fieldname": "email",
    "fieldtype": "Data",
+   "in_preview": 1,
    "label": "Email"
   },
   {
    "fieldname": "cause",
    "fieldtype": "Select",
    "in_list_view": 1,
+   "in_preview": 1,
    "label": "Cause",
    "options": "\nFever\nCough, cold\nBody aches\nWeakness, tiredness\nMinor infections\nDiabetes\nHypertension\nThyroid issues\nAsthma/COPD\nBlood tests\nX-ray, MRI, CT scan\nECG, ECHO\nAnxiety\nDepression\nCounseling or therapy sessions\nPregnancy check-ups\nIrregular periods\nMenopause-related symptoms\nAnnual physicals\nCancer screening\nBlood pressure/diabetes screening\nSprains\nMinor cuts\nSudden fever\nOthers...",
    "placeholder": "--select--"
@@ -70,6 +78,7 @@
   {
    "fieldname": "drs_for_cause",
    "fieldtype": "Link",
+   "in_preview": 1,
    "label": "Drs. for cause",
    "options": "Doctor Info"
   },
@@ -81,7 +90,8 @@
   {
    "fieldname": "date_of_birth",
    "fieldtype": "Date",
-   "label": "Date of Birth"
+   "label": "Date of Birth",
+   "reqd": 1
   },
   {
    "fieldname": "gender",
@@ -171,25 +181,32 @@
    "label": "Age"
   },
   {
+   "fieldname": "select_cause_availability_doctor_tab",
+   "fieldtype": "Tab Break",
+   "label": "Doctor Availability"
+  },
+  {
    "fieldname": "med_number",
    "fieldtype": "Data",
    "label": "Med. Number",
    "read_only": 1
   },
   {
-   "fieldname": "select_cause_availability_doctor_tab",
-   "fieldtype": "Tab Break",
-   "label": "Doctor Availability"
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nChecked-In\nAppointment Booked\nBooking Cancelled"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-09-02 15:01:10.524610",
+ "modified": "2025-10-29 11:32:08.883692",
  "modified_by": "Administrator",
  "module": "Cinic Management",
  "name": "Appointment test",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {
@@ -205,8 +222,18 @@
    "write": 1
   }
  ],
+ "queue_in_background": 1,
  "row_format": "Dynamic",
+ "show_name_in_global_search": 1,
+ "show_preview_popup": 1,
  "sort_field": "modified",
  "sort_order": "DESC",
- "states": []
+ "states": [
+  {
+   "color": "Green",
+   "title": "Draft"
+  }
+ ],
+ "track_seen": 1,
+ "track_views": 1
 }

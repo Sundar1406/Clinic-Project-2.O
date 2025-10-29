@@ -6,8 +6,6 @@ from frappe import _
 
 API_KEY = frappe.conf.get("api_key")
 
-
-
 def speech_to_text(file_bytes: bytes, filename: str):
     supported_formats = ['.m4a', '.webm', '.mp4', '.wav', '.mp3', '.ogg']
     if not any(filename.lower().endswith(fmt) for fmt in supported_formats):

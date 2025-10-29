@@ -233,7 +233,6 @@ frappe.ui.form.on("Consultation", {
                                 indicator: 'green'
                             });
                         }
-
                     }
                 })
             })
@@ -241,9 +240,9 @@ frappe.ui.form.on("Consultation", {
     }
 })
 
-
-
 //------------------------------------------Child Quantity Caculation------------------------------------------
+
+
 frappe.ui.form.on('Prescription Item Child', {
     frequency: function (frm, cdt, cdn) {
         calculate_quantity(cdt, cdn);

@@ -233,7 +233,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-09-01 15:36:48.206748",
+ "modified": "2025-10-29 17:45:00.944034",
  "modified_by": "Administrator",
  "module": "Cinic Management",
  "name": "Consultation",
@@ -257,5 +257,18 @@
  "search_fields": "patient_name",
  "sort_field": "modified",
  "sort_order": "DESC",
- "states": []
+ "states": [
+  {
+   "color": "Cyan",
+   "title": "Pending Appointments"
+  },
+  {
+   "color": "Yellow",
+   "title": "Waiting for Lab report"
+  },
+  {
+   "color": "Green",
+   "title": "Send To Pharmacy"
+  }
+ ]
 }

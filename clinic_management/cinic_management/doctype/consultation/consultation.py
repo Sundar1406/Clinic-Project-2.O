@@ -55,7 +55,7 @@ def get_consultation_chart_data():
         "values": data
     }
     
-# ----------------------------------List View Dashbord-----------------------------------------
+# # ----------------------------------List View Dashbord-----------------------------------------
 @frappe.whitelist()
 def get_consultation_chart_data():
     statuses = ["Pending", "Completed", "Refer to lab"]

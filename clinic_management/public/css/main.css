@@ -1,32 +1,62 @@
-/* ==================== Custom Desk Theme ==================== */
+/* ==================== Custom Desk Theme with AmstelvarAlpha Font ==================== */
+
+/* ===== Import AmstelvarAlpha font ===== */
+@font-face {
+  font-family: "AmstelvarAlpha";
+  src: url("https://mdn.github.io/shared-assets/fonts/variable-fonts/AmstelvarAlpha-VF.ttf");
+  font-style: normal;
+}
 
 /* ===== Global Font ===== */
-body, .form-control, .modal, .page-title, .layout-main, 
-.navbar, .awesomplete, .btn {
-  font-family: 'Inter', sans-serif !important;
+body,
+.form-control,
+.modal,
+.page-title,
+.layout-main,
+.navbar,
+.awesomplete,
+.btn {
+  font-family: "AmstelvarAlpha", sans-serif !important;
   color: #111827 !important;
 }
 
+/* ===== Base font styling for list views ===== */
+.list-row-container,
+.list-row,
+.list-row-col,
+.list-row-col > span,
+.list-row-col > div {
+  font-family: "AmstelvarAlpha", sans-serif !important;
+  color: #2c3e50 !important;
+  font-style: oblique 15deg;
+  font-weight: 500;
+}
+
 /* ===== Backgrounds ===== */
-.layout-main-section, .form-section, .page-container {
-  background: #f9fafb !important;  
+.layout-main-section,
+.form-section,
+.page-container {
+  background: #f9fafb !important;
 }
 
 /* ===== Navbar ===== */
 .navbar {
-  background: linear-gradient(135deg, #0072CE, #28A745) !important; 
+  background: linear-gradient(135deg, #0072CE, #28A745) !important;
   color: #fff !important;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
 }
-.navbar .navbar-brand, 
+
+.navbar .navbar-brand,
 .navbar .navbar-brand:hover {
   color: #fff !important;
   font-weight: 700;
 }
+
 .navbar .navbar-nav .nav-link {
   color: #fff !important;
   transition: 0.2s ease;
 }
+
 .navbar .navbar-nav .nav-link:hover {
   color: #e0e0e0 !important;
 }
@@ -37,6 +67,7 @@ body, .form-control, .modal, .page-title, .layout-main,
   border-right: none !important;
   color: #fff !important;
 }
+
 .sidebar .desk-sidebar-item a {
   color: #fff !important;
   font-weight: 500;
@@ -44,46 +75,79 @@ body, .form-control, .modal, .page-title, .layout-main,
   border-radius: 6px;
   transition: 0.3s ease;
 }
+
 .sidebar .desk-sidebar-item a:hover {
-  background: rgba(255,255,255,0.15) !important;
+  background: rgba(255, 255, 255, 0.15) !important;
 }
+
 .sidebar .desk-sidebar-item.active a {
-  background: rgba(255,255,255,0.25) !important;
+  background: rgba(255, 255, 255, 0.25) !important;
   font-weight: 600;
 }
 
 /* ===== Workspace / Cards ===== */
-.widget, .workspace .card, .card {
+.widget,
+.workspace .card,
+.card {
   background: #fff !important;
   border-radius: 12px !important;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.06) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06) !important;
   border: none !important;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-.widget:hover, .workspace .card:hover, .card:hover {
+
+.widget:hover,
+.workspace .card:hover,
+.card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 6px 16px rgba(0,0,0,0.08) !important;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* ===== Page Headings ===== */
+.page-head .title-text,
+.page-title {
+  font-family: "AmstelvarAlpha", sans-serif !important;
+  font-size: 1.5rem !important;
+  color: #0072CE !important;
+  font-style: oblique 15deg;
+  font-weight: bold;
 }
 
 /* ===== Buttons ===== */
-.btn {
+.btn,
+.btn-primary,
+.btn-default,
+.btn-secondary {
+  font-family: "AmstelvarAlpha", sans-serif !important;
   border-radius: 8px !important;
   font-weight: 600 !important;
+  letter-spacing: 1px;
+  font-style: oblique 15deg;
   transition: all 0.2s ease;
 }
+
 .btn-primary {
   background: linear-gradient(135deg, #0072CE, #28A745) !important;
   border: none !important;
   color: #fff !important;
 }
+
 .btn-primary:hover {
   opacity: 0.9;
   transform: translateY(-1px);
 }
+
 .btn-secondary {
   background: #f3f4f6 !important;
   border: 1px solid #e5e7eb !important;
   color: #333 !important;
+}
+
+/* ===== Dropdowns ===== */
+.dropdown-menu li > a,
+.dropdown-item {
+  font-family: "AmstelvarAlpha", sans-serif !important;
+  font-style: oblique 15deg;
 }
 
 /* ===== Forms ===== */
@@ -91,26 +155,30 @@ body, .form-control, .modal, .page-title, .layout-main,
   font-weight: 600 !important;
   color: #374151 !important;
 }
+
 .form-control {
   border-radius: 6px !important;
   border: 1px solid #d1d5db !important;
 }
+
 .form-control:focus {
   border-color: #0072CE !important;
-  box-shadow: 0 0 0 3px rgba(0,114,206,0.25) !important;
+  box-shadow: 0 0 0 3px rgba(0, 114, 206, 0.25) !important;
 }
 
 /* ===== Modals ===== */
 .modal-content {
   border-radius: 12px !important;
   border: none !important;
-  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
 }
+
 .modal-header {
   background: linear-gradient(135deg, #0072CE, #28A745) !important;
   color: #fff !important;
   border-bottom: none !important;
 }
+
 .modal-footer {
   border-top: 1px solid #e5e7eb !important;
 }
@@ -119,27 +187,24 @@ body, .form-control, .modal, .page-title, .layout-main,
 .list-row-container {
   border-bottom: 1px solid #e5e7eb !important;
 }
+
 .list-row:hover {
-  background: rgba(0,114,206,0.05) !important;
+  background: rgba(0, 114, 206, 0.05) !important;
 }
+
 .report-container .dt-cell {
   border: 1px solid #e5e7eb !important;
 }
+
 .report-container .dt-cell__content {
   color: #333 !important;
-}
-
-/* ===== Page Titles ===== */
-.page-title {
-  font-size: 1.4rem !important;
-  font-weight: 700 !important;
-  color: #0072CE !important;
 }
 
 /* ===== Badges / Tags ===== */
 .badge-primary {
   background: #0072CE !important;
 }
+
 .badge-success {
   background: #28A745 !important;
 }
@@ -148,10 +213,20 @@ body, .form-control, .modal, .page-title, .layout-main,
 ::-webkit-scrollbar {
   width: 8px;
 }
+
 ::-webkit-scrollbar-track {
   background: #f1f1f1;
 }
+
 ::-webkit-scrollbar-thumb {
   background: linear-gradient(135deg, #0072CE, #28A745);
   border-radius: 6px;
+}
+
+/* ===== Example usage for standalone text ===== */
+.sample {
+  font-family: "AmstelvarAlpha", sans-serif;
+  font-style: oblique 23deg;
+  font-weight: 500;
+  color: #2c3e50;
 }

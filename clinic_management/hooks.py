@@ -247,9 +247,9 @@ doc_events = {
     "Appointment test": {
         "on_submit": "clinic_management.cinic_management.doctype.appointment_test.appointment_test.on_submit"
     },
-     "Invoice Bill": {
-        "on_submit": "clinic_management.cinic_management.doctype.invoice_bill.invoice_bill.on_submit"
-    }
+    #  "Invoice Bill": {
+    #     "on_submit": "clinic_management.cinic_management.doctype.invoice_bill.invoice_bill.on_submit"
+    # }
 }
 
 # ---------------------------------------------Speech to Text-------------------------------------------------
@@ -275,12 +275,20 @@ app_description = "App for Clinic Management"
 app_icon = "octicon octicon-file-directory"
 app_color = "grey"
 app_email = "sundar@example.com"
-app_license = "MIT"
+ 
 
 app_include_css = "/assets/clinic_management/css/main.css"
+# app_include_css = "/assets/clinic_management/css/head.css"
 
 # -------------------------------------------For the logo Picture-----------------------------------------
 website_context = {"favicon": "/files/logo2_white.png"}
+
+doc_events = {
+    "Appointment Test": {
+        "on_submit": "clinic_management.cinic_management.doctype.appointment_test.appointment_test.send_appointment_sms"
+    }
+}
+
 
 
 

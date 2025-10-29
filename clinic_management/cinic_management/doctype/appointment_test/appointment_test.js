@@ -9,7 +9,7 @@ frappe.ui.form.on('Appointment test', {
             load_doctor_days(frm);
         }
     },
-
+    
     onload(frm) {
         load_doctor_days(frm);
     },
@@ -29,11 +29,13 @@ frappe.ui.form.on('Appointment test', {
 
 
 function load_doctor_days(frm) {
-    if (!frm.doc.drs_for_cause) return clear_fields(frm);
+    if (!frm.doc.drs_for_cause) 
+        return clear_fields(frm);
 
     frappe.db.get_doc('Doctor Info', frm.doc.drs_for_cause).then(doc => {
         const days = (doc.availability || []).map(r => r.day?.trim()).filter(Boolean);
-        if (!days.length) return no_availability(frm);
+        if (!days.length) 
+            return no_availability(frm);
 
         frm.set_df_property('select_appointment_day', 'options', days.join('\n'));
         frm.refresh_field('select_appointment_day');
@@ -53,7 +55,8 @@ function handle_day_selection(frm) {
         frm.set_value('select_appointment_day', '');
         return;
     }
-    if (!frm.doc.select_appointment_day) return clear_fields(frm);
+    if (!frm.doc.select_appointment_day) 
+        return clear_fields(frm);
 
     frappe.db.get_doc('Doctor Info', frm.doc.drs_for_cause)
         .then(doc => fetch_times_for_selected_day(frm, doc))
@@ -65,7 +68,8 @@ function fetch_times_for_selected_day(frm, doctor_doc) {
     const daySelected = frm.doc.select_appointment_day?.trim().toLowerCase();
     const match = (doctor_doc.availability || []).find(r => r.day?.trim().toLowerCase() === daySelected);
 
-    if (!match) return no_timeslot(frm, daySelected);
+    if (!match) 
+        return no_timeslot(frm, daySelected);
 
     const startMin = parseTimeToMinutes(match.time_from);
     const endMin = parseTimeToMinutes(match.time_to);
@@ -111,13 +115,15 @@ function getFiveEqualTimeSlots(startMin, endMin) {
 }
 
 function parseTimeToMinutes(timeStr) {
-    if (!timeStr) return null;
+    if (!timeStr) 
+        return null;
     let s = timeStr.trim(), ampm = null;
     const m = s.match(/([ap]\.?m\.?|am|pm)$/i);
     if (m) { ampm = m[0].toLowerCase().replace(/\./g, ''); s = s.replace(m[0], '').trim(); }
     const [hhRaw, mmRaw = '0'] = s.split(':');
     let hh = parseInt(hhRaw, 10), mm = parseInt(mmRaw, 10);
-    if (isNaN(hh) || isNaN(mm) || hh > 23 || mm > 59) return null;
+    if (isNaN(hh) || isNaN(mm) || hh > 23 || mm > 59) 
+        return null;
     if (ampm) {
         const isPM = ampm.startsWith('p');
         if (isPM && hh < 12) hh += 12;
@@ -142,4 +148,3 @@ const clear_fields = frm => {
 const no_availability = frm => { clear_fields(frm); frappe.msgprint('No availability defined for this doctor.'); };
 const no_timeslot = (frm, day) => { clear_fields(frm); frappe.msgprint(`No time slot found for ${day}.`); };
 const show_doc_error = err => { console.error(err); frappe.msgprint('Could not load Doctor Info.'); };
-//----------------------------------------------------------------------------------------------------------------
