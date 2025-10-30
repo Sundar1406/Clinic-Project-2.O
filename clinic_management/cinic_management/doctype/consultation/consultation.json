@@ -78,10 +78,10 @@
    "options": "Consult-.DD.-.MM.-.###"
   },
   {
+   "fetch_from": "med_number.full_name",
    "fieldname": "patient_name",
    "fieldtype": "Data",
-   "label": "Patient Name",
-   "read_only": 1
+   "label": "Patient Name"
   },
   {
    "fieldname": "patient_dob",
@@ -185,10 +185,11 @@
   },
   {
    "fieldname": "med_number",
-   "fieldtype": "Data",
+   "fieldtype": "Link",
    "in_list_view": 1,
    "in_standard_filter": 1,
    "label": "Med. Number",
+   "options": "Appointment test",
    "read_only": 1
   },
   {
@@ -233,7 +234,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-10-29 17:45:00.944034",
+ "modified": "2025-10-30 17:38:44.100482",
  "modified_by": "Administrator",
  "module": "Cinic Management",
  "name": "Consultation",
@@ -270,5 +271,8 @@
    "color": "Green",
    "title": "Send To Pharmacy"
   }
- ]
+ ],
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
 }

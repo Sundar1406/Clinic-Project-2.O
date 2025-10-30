@@ -1,4 +1,7 @@
 frappe.listview_settings["Appointment test"] = {
+
+    
+    
     onload: function(listview) {
         listview.page.add_inner_button(__('Show Cause Chart'), function() {
             frappe.call({

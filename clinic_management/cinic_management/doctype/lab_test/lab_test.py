@@ -5,9 +5,10 @@ import frappe
 from frappe.model.document import Document
 
 class LabTest(Document):
-    def before_save(self):
-        if self.status != "Completed":
-            frappe.throw("Before sending it to the doctor, set the status to Completed.")
+    pass
+    # def before_save(self):
+    #     if self.status != "Completed":
+    #         frappe.throw("Before sending it to the doctor, set the status to Completed.")
 
 
 @frappe.whitelist()

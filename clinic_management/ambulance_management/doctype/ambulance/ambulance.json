@@ -1,0 +1,109 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:ambulance_name",
+ "creation": "2025-10-30 13:29:33.884678",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ambulance_name",
+  "ambulance_number",
+  "vehicle_type",
+  "last_services_date",
+  "column_break_cefx",
+  "capacity",
+  "driver",
+  "last_service_date",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "ambulance_name",
+   "fieldtype": "Data",
+   "label": "Ambulance Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "ambulance_number",
+   "fieldtype": "Data",
+   "label": "Ambulance Number"
+  },
+  {
+   "fieldname": "vehicle_type",
+   "fieldtype": "Select",
+   "label": "Vehicle Type",
+   "options": "Emergency\nNon-Emergency\nMortuary"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Available\nOnTrip\nUnderMaintenance"
+  },
+  {
+   "fieldname": "capacity",
+   "fieldtype": "Int",
+   "label": "Capacity"
+  },
+  {
+   "fieldname": "driver",
+   "fieldtype": "Link",
+   "label": "Driver",
+   "options": "Driver"
+  },
+  {
+   "fieldname": "last_service_date",
+   "fieldtype": "Date",
+   "label": "Last Service Date"
+  },
+  {
+   "fieldname": "column_break_cefx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_services_date",
+   "fieldtype": "Time",
+   "label": "Last Services Date"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-30 19:33:35.780357",
+ "modified_by": "Administrator",
+ "module": "Ambulance Management",
+ "name": "Ambulance",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [
+  {
+   "color": "Green",
+   "title": "Available"
+  },
+  {
+   "color": "Pink",
+   "title": "OnTrip"
+  },
+  {
+   "color": "Purple",
+   "title": "UnderMaintenance"
+  }
+ ]
+}

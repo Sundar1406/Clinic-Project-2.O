@@ -1,5 +1,6 @@
 {
  "actions": [],
+ "allow_guest_to_view": 1,
  "allow_rename": 1,
  "autoname": "format:{first_name}-{#####}",
  "color": "#8B0000",
@@ -21,7 +22,7 @@
   "age",
   "gender",
   "address",
-  "status",
+  "website",
   "select_cause_availability_doctor_tab",
   "select_cause_availability_doctor_section",
   "drs_for_cause",
@@ -192,17 +193,18 @@
    "read_only": 1
   },
   {
-   "fieldname": "status",
-   "fieldtype": "Select",
-   "label": "Status",
-   "options": "Draft\nChecked-In\nAppointment Booked\nBooking Cancelled"
+   "default": "http://127.0.0.1:8002",
+   "fieldname": "website",
+   "fieldtype": "Data",
+   "label": "Website",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-10-29 11:32:08.883692",
+ "modified": "2025-10-30 17:14:39.295896",
  "modified_by": "Administrator",
  "module": "Cinic Management",
  "name": "Appointment test",
@@ -222,7 +224,6 @@
    "write": 1
   }
  ],
- "queue_in_background": 1,
  "row_format": "Dynamic",
  "show_name_in_global_search": 1,
  "show_preview_popup": 1,
@@ -234,6 +235,7 @@
    "title": "Draft"
   }
  ],
+ "track_changes": 1,
  "track_seen": 1,
  "track_views": 1
 }

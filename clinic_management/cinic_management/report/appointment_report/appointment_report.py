@@ -70,9 +70,8 @@ def get_chart(data):
                 }
             ]
         },
-        "type": "line",
-        "height": 300,
-        "colors": ['#1f77b4']
+        "type": "donut",
+        "height": 300
     }
     return chart
 

@@ -277,7 +277,7 @@ app_color = "grey"
 app_email = "sundar@example.com"
  
 
-app_include_css = "/assets/clinic_management/css/main.css"
+# app_include_css = "/assets/clinic_management/css/main.css"
 # app_include_css = "/assets/clinic_management/css/head.css"
 
 # -------------------------------------------For the logo Picture-----------------------------------------
@@ -288,6 +288,9 @@ doc_events = {
         "on_submit": "clinic_management.cinic_management.doctype.appointment_test.appointment_test.send_appointment_sms"
     }
 }
+
+
+
 
 
 

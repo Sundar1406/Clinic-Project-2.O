@@ -3,6 +3,10 @@
 
 frappe.ui.form.on('Appointment test', {
     refresh(frm) {
+
+        if (frm.doc.website){
+            frm.add_web_link(frm.doc.website,'🩸 Go to Official Website')
+        }
 // --------------------------------Dr Selection and Slot Allocation----------------------------------
 
         if (!frm.is_new() && frm.doc.drs_for_cause) {
