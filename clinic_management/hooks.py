@@ -276,8 +276,9 @@ app_icon = "octicon octicon-file-directory"
 app_color = "grey"
 app_email = "sundar@example.com"
  
-
+# Used
 # app_include_css = "/assets/clinic_management/css/main.css"
+
 # app_include_css = "/assets/clinic_management/css/head.css"
 
 # -------------------------------------------For the logo Picture-----------------------------------------

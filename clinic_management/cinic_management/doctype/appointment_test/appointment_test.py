@@ -14,7 +14,7 @@ class Appointmenttest (Document):
             self.med_number = make_autoname("MED-NC.####")
             # self.name = self.med_number
             
-    # -------------------------------- Full name & basic validations --------------------------------
+    # -------------------------------- Full name  --------------------------------
     def before_save(self):
         self.full_name = f"{self.first_name} {self.last_name or ''}".strip()
 

@@ -41,7 +41,8 @@
    "fieldtype": "Data",
    "in_list_view": 1,
    "label": "First Name",
-   "reqd": 1
+   "reqd": 1,
+   "set_only_once": 1
   },
   {
    "fieldname": "last_name",
@@ -77,6 +78,7 @@
    "fieldtype": "Column Break"
   },
   {
+   "description": "<p style=\"color: red;\">\n  The cause you enter will be visible to your treating doctor.\n</p>",
    "fieldname": "drs_for_cause",
    "fieldtype": "Link",
    "in_preview": 1,
@@ -91,8 +93,7 @@
   {
    "fieldname": "date_of_birth",
    "fieldtype": "Date",
-   "label": "Date of Birth",
-   "reqd": 1
+   "label": "Date of Birth"
   },
   {
    "fieldname": "gender",
@@ -204,7 +205,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-10-30 17:14:39.295896",
+ "modified": "2025-11-01 18:54:09.118881",
  "modified_by": "Administrator",
  "module": "Cinic Management",
  "name": "Appointment test",
@@ -235,7 +236,6 @@
    "title": "Draft"
   }
  ],
- "track_changes": 1,
  "track_seen": 1,
  "track_views": 1
 }

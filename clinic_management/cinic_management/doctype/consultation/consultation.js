@@ -47,7 +47,7 @@ frappe.ui.form.on("Consultation", {
                 });
                 this.innerText = 'Hide Status Chart';
             }
-        });
+        }); 
 
         // ----------------------------------------Send to lab Button-------------------------------------
         if (!frm.is_new()) {

@@ -1,7 +1,9 @@
 {
  "actions": [],
+ "allow_import": 1,
  "allow_rename": 1,
  "autoname": "field:ambulance_name",
+ "beta": 1,
  "creation": "2025-10-30 13:29:33.884678",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -20,7 +22,9 @@
   {
    "fieldname": "ambulance_name",
    "fieldtype": "Data",
+   "in_list_view": 1,
    "label": "Ambulance Name",
+   "reqd": 1,
    "unique": 1
   },
   {
@@ -69,7 +73,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-10-30 19:33:35.780357",
+ "modified": "2025-11-01 18:55:29.326847",
  "modified_by": "Administrator",
  "module": "Ambulance Management",
  "name": "Ambulance",
@@ -105,5 +109,6 @@
    "color": "Purple",
    "title": "UnderMaintenance"
   }
- ]
+ ],
+ "track_changes": 1
 }
